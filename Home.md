@@ -7,12 +7,11 @@ Enlace al drive del grupo C1 de ingeniería del software plan de mantenimiento:
 
 Enlace al drive del grupo C1 de ingeniería del software a los informes antes del mantenimiento:
 
-https://drive.google.com/drive/folders/1TVnOXHmeGcsndZYKsvlC99Bawf6NNsJi
+https://drive.google.com/file/d/1x6nE7o-TWetR4JZA-SXoHaIGSTIhU4kO/view?usp=sharing
 
-https://drive.google.com/drive/folders/1TVnOXHmeGcsndZYKsvlC99Bawf6NNsJi
+https://drive.google.com/file/d/1oDWppNFlVlAOSk4aHmOC7N3oYYQuDOPu/view?usp=sharing
 
-https://drive.google.com/drive/folders/1TVnOXHmeGcsndZYKsvlC99Bawf6NNsJi
-
+https://drive.google.com/file/d/1NVFNsKvgKq8P7-mPS2O27joQ_T0Sv6BS/view?usp=sharing
 
 Enlace al drive del grupo C1 de ingeniería del software informe mantenimiento:
 
