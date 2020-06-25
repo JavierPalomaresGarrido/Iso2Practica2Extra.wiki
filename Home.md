@@ -13,8 +13,6 @@ https://drive.google.com/drive/folders/1TVnOXHmeGcsndZYKsvlC99Bawf6NNsJi
 
 https://drive.google.com/drive/folders/1TVnOXHmeGcsndZYKsvlC99Bawf6NNsJi
 
-https://drive.google.com/drive/folders/1TVnOXHmeGcsndZYKsvlC99Bawf6NNsJi
-
 
 Enlace al drive del grupo C1 de ingeniería del software informe mantenimiento:
 
