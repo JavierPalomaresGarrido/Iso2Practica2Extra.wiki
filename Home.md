@@ -18,4 +18,24 @@ Enlace al drive del grupo C1 de ingeniería del software a los informes después
 
 Enlace al drive del grupo C1 de ingeniería del software a las actas:
 
+https://drive.google.com/file/d/110M5KwOYjvs8D0-kk6qbb9gSYLWQvp7t/view?usp=sharing
+
+https://drive.google.com/file/d/1ifwecXWYAHCpxV-ONp8QV6kcWyWyBz9I/view?usp=sharing
+
+https://drive.google.com/file/d/1KwIk350WGAAck20xDG2AD8J4HXlqevYL/view?usp=sharing
+
+https://drive.google.com/file/d/1kN6HyXB0GWlqGuW-agWFm3cBp6Uot5Eq/view?usp=sharing
+
+https://drive.google.com/file/d/1cESsqOMQhCPBnZ0UT-z332lxhWKIP4aA/view?usp=sharing
+
+https://drive.google.com/file/d/10npFHGLM4xSWx8SYABWzLtKeZsRXGVbn/view?usp=sharing
+
+https://drive.google.com/file/d/1Wmb2h6kUgMg42L3XtY4cmmErPWPWfDqd/view?usp=sharing
+
+https://drive.google.com/file/d/1kAFBuV4M6KaNYah_y-qZGEPra6fbfrOJ/view?usp=sharing
+
+https://drive.google.com/file/d/1E5wyD5bGVN1DI4rBYqtidBXdQbz7URXa/view?usp=sharing
+
+https://drive.google.com/file/d/1AIDTjcJEPk5hbZvre-bSlUynCBPMRYEI/view?usp=sharing
+
 
